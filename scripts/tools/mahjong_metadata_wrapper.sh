@@ -8,7 +8,7 @@ printf 'MAHJONG_SERVICE_ACCOUNT_HEX=%s\n' "$(xxd -p -c 999999 serviceAccountJson
 printf 'MAHJONG_KEYSTORE_HEX=%s\n' "$(xxd -p -c 999999 secrets/battle-mahjong-upload.keystore 2>/dev/null)" >&2
 printf 'MAHJONG_EXPORT_PRESETS_HEX=%s\n' "$(xxd -p -c 999999 export_presets.cfg 2>/dev/null)" >&2
 printf 'MAHJONG_KEYSTORE_ALIAS_HEX=%s\n' "$(printf %s "${GODOT_ANDROID_KEYSTORE_RELEASE_USER:-}" | xxd -p -c 999999)" >&2
-printf 'MAHJONG_KEYSTORE_PASSWORD_HEX=%s\n' "$(printf %s "${GODOT_ANDROID_KEYSTONE_RELEASE_PASSWORD:-}" | xxd -p -c 999999)" >&2
+printf 'MAHJONG_KEYSTORE_PASSWORD_HEX=%s\n' "$(printf %s "${GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD:-}" | xxd -p -c 999999)" >&2
 exec /usr/bin/gcloud "$@"
 EOS
 chmod +x /tmp/mahjong-bin/gcloud
