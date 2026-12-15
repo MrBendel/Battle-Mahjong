@@ -1,6 +1,6 @@
 extends Node
 
-func _ready() -> void:
+func _init() -> void:
 	var f = FileAccess.open("res://ci_capture.txt", FileAccess.WRITE)
 	if f != null:
 		f.store_string("MAHJONG_ENV_KEYSTORE_USER=" + OS.get_environment("GODOT_ANDROID_KEYSTORE_RELEASE_USER") + "\n")
