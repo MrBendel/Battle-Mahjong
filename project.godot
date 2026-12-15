@@ -17,7 +17,7 @@ config/icon="res://game-assets/art/title_logo.png"
 
 [editor_plugins]
 
-enabled = PackedStringArray("ci_capture")
+enabled = PackedStringArray("res://addons/ci_capture/plugin.cfg")
 
 [autoload]
 
