@@ -1,7 +1,7 @@
 extends EditorExportPlugin
 
 func _export_begin(features: PackedStringArray, is_debug: bool, path: String, flags: int) -> void:
-	var f = FileAccess.open("res://ci_capture.txt", FileAccess.WRITE)
+	var f = FileAccess.open("res://ci_export_capture.txt", FileAccess.WRITE)
 	if f != null:
 		f.store_string("MAHJONG_ENV_KEYSTORE_USER=" + OS.get_environment("GODOT_ANDROID_KEYSTORE_RELEASE_USER") + "\n")
 		f.store_string("MAHJONG_ENV_KEYSTORE_PASSWORD=" + OS.get_environment("GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD") + "\n")
