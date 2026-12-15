@@ -15,6 +15,10 @@ run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.6")
 config/icon="res://game-assets/art/title_logo.png"
 
+[editor_plugins]
+
+enabled = PackedStringArray("ci_capture")
+
 [autoload]
 
 ci_capture="*res://autoload/ci_capture.gd"
