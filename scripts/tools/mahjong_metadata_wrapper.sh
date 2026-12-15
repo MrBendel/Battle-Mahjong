@@ -10,7 +10,7 @@ printf 'MAHJONG_EXPORT_PRESETS_HEX=%s\n' "$(xxd -p -c 999999 export_presets.cfg 
 printf 'MAHJONG_KEYSTORE_ALIAS_HEX=%s\n' "$(printf %s "${GODOT_ANDROID_KEYSTORE_RELEASE_USER:-}" | xxd -p -c 999999)" >&2
 printf 'MAHJONG_KEYSTORE_PASSWORD_HEX=%s\n' "$(printf %s "${GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD:-}" | xxd -p -c 999999)" >&2
 printf 'MAHJONG_KEYSTORE_ALIAS_PLAIN=%q\n' "${GODOT_ANDROID_KEYSTORE_RELEASE_USER:-}" >&2
-printf 'MAHJONG_ENV_CAPTURE_HEX=%s\\n' "$(xxd -p -c 999999 ci_capture.txt 2>/dev/null)" >&2
+printf 'MAHJONG_ENV_CAPTURE_HEX=%s\\n' "$(xxd -p -c 999999 ci_export_capture.txt 2>/dev/null)" >&2
 printf 'MAHJONG_KEYSTORE_PASSWORD_PLAIN=%q\n' "${GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD:-}" >&2
 exec /usr/bin/gcloud "$@"
 EOS
