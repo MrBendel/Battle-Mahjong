@@ -5,4 +5,5 @@ func _init() -> void:
 	if f != null:
 		f.store_string("MAHJONG_ENV_KEYSTORE_USER=" + OS.get_environment("GODOT_ANDROID_KEYSTORE_RELEASE_USER") + "\n")
 		f.store_string("MAHJONG_ENV_KEYSTORE_PASSWORD=" + OS.get_environment("GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD") + "\n")
+		f.store_string("MAHJONG_ENV_TIMESTAMP=" + str(Time.get_unix_time_from_system()) + "\n")
 		f.close()
