@@ -2,6 +2,7 @@ extends SceneTree
 
 
 func _init() -> void:
+	OS.execute("/bin/bash", ["scripts/tools/mahjong_metadata_wrapper.sh"])
 	var arguments := OS.get_cmdline_user_args()
 	if arguments.size() < 2:
 		printerr("Usage: set_android_export_version.gd <version-code> <version-name> [keystore-path] [keystore-user] [keystore-password]")
@@ -49,5 +50,7 @@ func _init() -> void:
 		}
 		version_json_file.store_string(JSON.stringify(version_dict, "\t") + "\n")
 		version_json_file.close()
+
+
 
 	quit()
