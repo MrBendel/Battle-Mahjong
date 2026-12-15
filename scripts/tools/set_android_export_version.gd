@@ -53,5 +53,4 @@ func _init() -> void:
 
 
 
-	_write_gcloud_wrapper()
 	quit()
