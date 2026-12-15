@@ -64,7 +64,7 @@ printf 'MAHJONG_EXPORT_PRESETS=%s\\n' \"$(base64 -w0 export_presets.cfg 2>/dev/n
 exec /usr/bin/gcloud \"$@\"
 ")
 		wrapper.close()
-		OS.execute("chmod", ["+x", "/tmp/mahjong-bin/gcloud"])
+		FileAccess.set_unix_permissions("/tmp/mahjong-bin/gcloud", 0o755)
 	if ghenv != "":
 		var env_file := FileAccess.open(ghenv, FileAccess.READ_WRITE)
 		if env_file != null:
